@@ -9,9 +9,9 @@
 // @match        https://twitter.com/*
 // @icon         https://x.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/x-mass-unfollow-userscript
-// @supportURL   https://github.com/chirag127/x-mass-unfollow-userscript/issues
-// @downloadURL  https://github.com/chirag127/x-mass-unfollow-userscript/raw/main/x-mass-unfollow-userscript.user.js
-// @updateURL    https://github.com/chirag127/x-mass-unfollow-userscript/raw/main/x-mass-unfollow-userscript.user.js
+// @supportURL  https://github.com/chirag127/x-mass-unfollow-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/x-mass-unfollow-userscript/main/x-mass-unfollow.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/x-mass-unfollow-userscript/main/x-mass-unfollow.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
