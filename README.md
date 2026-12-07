@@ -37,6 +37,24 @@ Unfollowing is immediate and irreversible from the script's side. Scan, read the
 
 The script acts with your own signed-in session against your own account. It is not an anti-bot bypass - it uses the same endpoints the site's own page uses.
 
+## Configuration
+
+Settings persist in `localStorage` under `xmu.settings.v1`: `cap` (default 100, hard cap 1000), `skipProtected` (true), `skipMutual` (true), `concurrency` (3), `whitelist` (empty).
+
+## Test
+
+```bash
+node --check x-mass-unfollow.user.js
+```
+
+This checks syntax only. Live behavior needs a signed-in x.com session; try a small cap first.
+
+## Project layout
+
+- `x-mass-unfollow.user.js` - the whole product (IIFE, `@grant none`).
+- `x-mass-unfollow-userscript.user.js` - byte-identical copy.
+- `AGENTS.md` - agent rules. `okf/` - knowledge bundle.
+
 ## Documentation
 
 See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
